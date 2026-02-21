@@ -108,9 +108,9 @@ I’m working toward becoming a **Creative Technology Engineer**, focusing on:
 * Contribute to open-source projects
 
 ---
-## 📈 Activity Graph
+## 📈 Activity
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Kartikey-itis)
+![Activity](https://github-readme-streak-stats.herokuapp.com/?user=Kartikey-itis)
 
 ---
 
